@@ -1,0 +1,50 @@
+{
+  "name": "dsh-deepseek-web",
+  "version": "1.0.0",
+  "description": "DSH sidebar entry that opens chat.deepseek.com in a standalone Chrome/Edge app window with a persistent login profile.",
+  "icon": "./icon.png",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek",
+    "deepseek-harness",
+    "sidebar",
+    "browser",
+    "standalone-window",
+    "desktop"
+  ],
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "icon.png"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [],
+      "platform": "web"
+    }
+  },
+  "license": "MIT",
+  "author": "dsh-deepseek-web contributors",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sen5yal-zz/dsh-deepseek-web.git"
+  },
+  "homepage": "https://github.com/sen5yal-zz/dsh-deepseek-web#readme",
+  "bugs": {
+    "url": "https://github.com/sen5yal-zz/dsh-deepseek-web/issues"
+  }
+}

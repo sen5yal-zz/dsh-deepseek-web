@@ -1,0 +1,11 @@
+# dsh-deepseek-web — DSH bundle patch
+#
+# This is the single mount switch for the plugin. Remove this row (or set
+# disabled: true) and restart DSH to stop loading the plugin.
+#
+# The id/name here, package.json's name, and the package the DSH plugin
+# manager installs must all match: "dsh-deepseek-web".
+
+- insert:
+    - id: deepseek-web
+      name: dsh-deepseek-web
